@@ -1,6 +1,6 @@
 # EX01 Developing a Simple Webserver
 
-# Date: 24.11.2026
+# Date: 25.11.2026
 # AIM:
 To develop a simple webserver to serve html pages and display the configuration details of laptop.
 
@@ -21,7 +21,6 @@ Serving the HTML pages.
 Testing the webserver.
 
 # PROGRAM:
-...
 from http.server import HTTPServer,BaseHTTPRequestHandler
 content="""<!DOCTYPE html>
 <html>
@@ -85,7 +84,6 @@ print("This is my webserver")
 server_address=("",8000)
 httpd=HTTPServer(server_address,Myserver)
 httpd.serve_forever()
-...
 # OUTPUT:
 <img width="998" height="791" alt="Screenshot 2026-11-24 102634" src="https://github.com/user-attachments/assets/c6fa5c21-02d1-4698-bcea-4f0fb8956deb" /> 
 <img width="1905" height="973" alt="Screenshot 2026-11-24 102732" src="https://github.com/user-attachments/assets/161f281d-cab2-425e-af50-a428c16bd2e1" />
